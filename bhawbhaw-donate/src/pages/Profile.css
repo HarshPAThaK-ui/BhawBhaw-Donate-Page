@@ -1,0 +1,25 @@
+.profile-page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: var(--space-6) var(--space-4);
+}
+
+.profile-title {
+  margin: 0 0 var(--space-4) 0;
+  font-size: 22px;
+}
+
+.profile-form {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.profile-disabled {
+  background: #f6f0e9;
+  color: var(--color-muted);
+}
+
+.profile-msg {
+  color: var(--color-muted);
+  font-size: 14px;
+}

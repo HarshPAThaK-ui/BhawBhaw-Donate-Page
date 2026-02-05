@@ -1,0 +1,51 @@
+.notifications-page {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: var(--space-6) var(--space-4);
+}
+
+.notifications-header {
+  margin-bottom: var(--space-4);
+}
+
+.notifications-title {
+  margin: 0;
+  font-size: 22px;
+}
+
+.notifications-list {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.notifications-item {
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: #fff;
+  cursor: pointer;
+}
+
+.notifications-item.is-unread {
+  background: #f7efe6;
+  border-color: #e7d8c9;
+}
+
+.notifications-item.is-read {
+  color: var(--color-muted);
+}
+
+.notifications-message {
+  font-size: 15px;
+}
+
+.notifications-time {
+  font-size: 12px;
+  color: var(--color-muted);
+  margin-top: var(--space-1);
+}
+
+.notifications-empty {
+  text-align: center;
+  padding: var(--space-5);
+}

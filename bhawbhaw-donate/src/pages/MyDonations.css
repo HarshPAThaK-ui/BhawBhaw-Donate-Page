@@ -1,0 +1,89 @@
+.mydonations-page {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: var(--space-6) var(--space-4);
+}
+
+.mydonations-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-4);
+}
+
+.mydonations-link {
+  color: var(--color-primary);
+}
+
+.mydonations-summary {
+  display: grid;
+  gap: var(--space-2);
+  margin-bottom: var(--space-5);
+}
+
+.mydonations-list {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.mydonations-card {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.mydonations-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.mydonations-title {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.mydonations-id {
+  margin-top: 2px;
+  color: var(--color-muted);
+  font-size: 12px;
+  letter-spacing: 0.2px;
+}
+
+.mydonations-section {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.mydonations-muted {
+  color: var(--color-muted);
+  font-size: 14px;
+}
+
+.mydonations-empty {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.status-badge {
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  text-transform: capitalize;
+  background: #efe6dd;
+  color: var(--color-primary);
+  border: 1px solid var(--color-border);
+  align-self: flex-start;
+}
+
+.status-created {
+  background: #f4e7d7;
+}
+
+.status-inspected {
+  background: #efe1cf;
+}
+
+.status-delivered {
+  background: #e7d3bc;
+}

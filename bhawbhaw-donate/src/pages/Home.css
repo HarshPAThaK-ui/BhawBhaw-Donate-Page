@@ -1,0 +1,67 @@
+.home-page {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: var(--space-6) var(--space-4);
+  display: grid;
+  gap: var(--space-5);
+}
+
+.home-auth {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: var(--space-2);
+  gap: var(--space-2);
+  align-items: center;
+}
+
+.home-auth-link {
+  color: var(--color-primary);
+}
+
+.home-donate {
+  background: #f4e7d7;
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  text-align: center;
+}
+
+.home-donate h2 {
+  margin: 0 0 var(--space-2) 0;
+  font-size: 26px;
+}
+
+.home-subtext {
+  margin: 0 0 var(--space-4) 0;
+  color: var(--color-muted);
+}
+
+.home-cta {
+  display: inline-block;
+}
+
+.home-how h3 {
+  margin: 0 0 var(--space-2) 0;
+  font-size: 18px;
+}
+
+.home-steps {
+  display: grid;
+  gap: var(--space-2);
+  color: var(--color-muted);
+}
+
+.home-impact {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.home-impact-text {
+  margin: 0;
+  color: var(--color-muted);
+}
+
+.home-impact-link {
+  color: var(--color-primary);
+}

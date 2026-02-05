@@ -1,0 +1,51 @@
+.donate-page {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 48px var(--space-4) 64px;
+}
+
+.donate-hero {
+  background: linear-gradient(135deg, #f4e7d7, #e6d3bf);
+  border-radius: var(--radius-lg);
+  padding: 32px 36px;
+  margin-bottom: 32px;
+  box-shadow: var(--shadow-subtle);
+}
+
+.donate-hero-tagline {
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 12px;
+  color: var(--color-muted);
+  margin: 0 0 var(--space-2) 0;
+}
+
+.donate-hero h2 {
+  margin: 0 0 var(--space-2) 0;
+  font-size: 30px;
+}
+
+.donate-hero-subtext {
+  margin: 0 0 10px 0;
+  color: var(--color-muted);
+}
+
+.donate-hero-note {
+  margin: 0;
+  font-style: italic;
+  color: var(--color-muted);
+}
+
+.donate-links {
+  display: flex;
+  gap: var(--space-2);
+  align-items: center;
+  margin-bottom: 24px;
+  color: var(--color-muted);
+}
+
+.donate-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 24px;
+}
